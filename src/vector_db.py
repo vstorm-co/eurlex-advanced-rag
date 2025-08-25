@@ -30,11 +30,9 @@ class VectorDB:
             serializable_data = []
             for result_list in query_vector:
                 for hit in result_list:
-                    serializable_data.append({
-                        "id": hit.get("id"),
-                        "distance": hit.get("distance"),
-                        "entity": hit.get("entity", {})
-                    })
+                    serializable_data.append(
+                        {"id": hit.get("id"), "distance": hit.get("distance"), "entity": hit.get("entity", {})}
+                    )
             return query_vector, json.dumps(serializable_data)
         except Exception as e:
             logger.error(f"Error during vector search: {e}")

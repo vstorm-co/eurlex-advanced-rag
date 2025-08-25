@@ -1,4 +1,4 @@
-# Advanced RAG with Rerankers
+# EUR-Lex: Advanced RAG
 
 This repository demonstrates the application of rerankers as an Advanced RAG (Retrieval-Augmented Generation) technique to improve retrieval performance. The project showcases how reranking can enhance the quality of retrieved documents before they are passed to the generation model.
 
